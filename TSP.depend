@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1776485043 source:c:\users\filho\onedrive\햞ea de trabalho\tsp\main.cpp
+	"data.h"
+	"tsp.h"
+	<iostream>
+	<ctime>
+
+1780112314 source:c:\users\filho\onedrive\햞ea de trabalho\tsp\tsp.cpp
+	"tsp.h"
+	<algorithm>
+	<cstdlib>
+	<ctime>
+	<math.h>
+	<iostream>
+
+1776111491 c:\users\filho\onedrive\햞ea de trabalho\tsp\tsp.h
+	<vector>
+
+1776111489 c:\users\filho\onedrive\햞ea de trabalho\tsp\data.h
+	<iostream>
+	<string>
+	<fstream>
+	<cmath>
+	<vector>
+
+1776106375 source:c:\users\filho\onedrive\햞ea de trabalho\tsp\data.cpp
+	"data.h"
+	<vector>
+
